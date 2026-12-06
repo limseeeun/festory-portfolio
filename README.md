@@ -3,6 +3,8 @@
 > 대학 축제의 공지, 주점 홍보·예약, QR 주문, 현장 운영과 정산까지 하나로 연결한 반응형 웹앱입니다.
 > 팀 저장소는 **비공개**라서, 이 저장소에는 코드 없이 서비스와 **제가 맡은 부분**만 정리했습니다. 상세 구현은 면접에서 설명드릴 수 있습니다.
 
+![Festory 소개 페이지](images/01-landing.png)
+
 | 항목 | 내용 |
 | --- | --- |
 | 기간 | 2026.09 ~ 2026.12 |
@@ -20,6 +22,40 @@
 | **관리자** | 학교 라이선스, 전체 운영 현황 |
 
 **운영 흐름:** 주점 탐색 → 예약 → 대기·호출 → 테이블 배정 → QR 주문 → 조리·서빙 → 정산
+
+## 화면
+
+> 화면의 학교·주점·이름·수치는 모두 데모용 가상 데이터입니다.
+
+### 학생
+
+| 축제 지도 | 주점 목록 | 타임별 예약 | 테이블 QR 주문 |
+| :---: | :---: | :---: | :---: |
+| <img src="images/03-student-home-map.png" width="200"> | <img src="images/04-pub-list.png" width="200"> | <img src="images/05-reservation.png" width="200"> | <img src="images/06-table-qr-order.png" width="200"> |
+
+| 번호팅 | 재학생 QR 인증 (현장 확인) |
+| :---: | :---: |
+| <img src="images/10-number-matching.png" width="200"> | <img src="images/35-student-pass-check.png" width="200"> |
+
+### 주점 운영자
+
+| 홀 · 테이블 현황 | 주방 주문서 |
+| :---: | :---: |
+| ![홀](images/12-operator-hall.png) | ![주방](images/14-operator-kitchen.png) |
+
+| 예약 · 입장 대기 관리 |
+| :---: |
+| ![대기 관리](images/16-operator-queue.png) |
+
+### 총학생회 · 관리자
+
+| 축제 운영 홈 | 주점 승인 관리 |
+| :---: | :---: |
+| ![총학 홈](images/23-council-home.png) | ![관리 현황](images/25-council-management.png) |
+
+| 공지 · 배치도 설정 | 관리자 통합 상황실 |
+| :---: | :---: |
+| ![배치도](images/29-council-map-notice.png) | ![관리자](images/38-admin-dashboard.png) |
 
 ## 기술 스택
 
