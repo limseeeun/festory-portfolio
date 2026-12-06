@@ -93,4 +93,4 @@
 
 ---
 
-📫 seeunlim29@gmail.com · [GitHub 프로필](https://github.com/limseeeun)
+📫 limseeun566@gmail.com · [GitHub 프로필](https://github.com/limseeeun)
